@@ -1,0 +1,18 @@
+{
+  "enzymes": 452,
+  "observations": 8136,
+  "descripteurs_par_enzyme": 7,
+  "noms_descripteurs": [
+    "longueur",
+    "masse_moleculaire_da",
+    "point_isoelectrique",
+    "gravy",
+    "aromaticite",
+    "indice_instabilite",
+    "charge_nette_ph7"
+  ],
+  "cible": "Q5N2G0",
+  "lignes_cible_none": 18,
+  "controle_inclus": "Sans Cetoacide",
+  "note": "Descripteurs calculés sur les séquences complètes; pas encore de descripteurs moléculaires."
+}

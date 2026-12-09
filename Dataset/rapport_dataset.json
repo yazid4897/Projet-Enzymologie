@@ -1,0 +1,11 @@
+{
+  "enzymes_excel": 452,
+  "enzymes_avec_sequence": 452,
+  "enzymes_sans_sequence": [],
+  "sequences_fasta": 452,
+  "substrats_et_controle": 18,
+  "lignes_dataset": 8136,
+  "activites_numeriques": 8118,
+  "activites_none": 18,
+  "lignes_cible": 18
+}
